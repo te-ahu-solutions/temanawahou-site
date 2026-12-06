@@ -230,8 +230,8 @@ img{max-width:100%}
         <p class="eyebrow" style="color: #E3B23C">He taonga · Heringa Mei Kereama</p>
         <h2>Heringa Mei Kereama opens with karakia</h2>
       </div>
-      <div style="position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: #000"><iframe src="https://www.youtube-nocookie.com/embed/jWdYQB3Fivg" title="Koro Heringa Kereama" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
-      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #D8CFBE; max-width: 820px">As kaumātua, Heringa Mei Kereama opens the New Zealand Polynesian Festival (now Te Matatini) with karakia at Avondale Racecourse, Tāmaki Makaurau, in February 1981. Titihuia, Aunty Faye, Aunty Api and Uncle Alfred are seen as they walk past the camera, and Titihuia and Uncle Alfred can be seen watching the kapa haka.</p>
+      <div style="position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: #000"><iframe id="tmh-video" src="https://www.youtube-nocookie.com/embed/jWdYQB3Fivg" title="Heringa Mei Kereama opens with karakia, 1981" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+      <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #D8CFBE; max-width: 820px">As kaumātua, Heringa Mei Kereama opens the New Zealand Polynesian Festival (now Te Matatini) with karakia at Avondale Racecourse, Tāmaki Makaurau, in February 1981. At <button type="button" class="ts" data-t="65" style="font: inherit; color: #E3B23C; font-weight: 600; text-decoration: underline; background: none; border: 0; padding: 0; cursor: pointer">1:05</button>, Titihuia walks past the camera with Aunty Faye, Aunty Api and Anton. At <button type="button" class="ts" data-t="89" style="font: inherit; color: #E3B23C; font-weight: 600; text-decoration: underline; background: none; border: 0; padding: 0; cursor: pointer">1:29</button>, Titihuia and Uncle Alfred sit watching the kapa haka.</p>
     </div>
   </section>
 
@@ -671,5 +671,5 @@ img{max-width:100%}
   addEventListener('hashchange',show); show();
 }
 </script>
-</body>
+<script>document.addEventListener("click",function(e){var b=e.target.closest("button.ts");if(!b)return;var f=document.getElementById("tmh-video");if(!f)return;f.src="https://www.youtube-nocookie.com/embed/jWdYQB3Fivg?start="+b.dataset.t+"&autoplay=1";f.scrollIntoView({behavior:"smooth",block:"center"});});</script></body>
 </html>
