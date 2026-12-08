@@ -14,7 +14,7 @@ body{margin:0;background:#F7F4EE;color:#1F1A19;font-family:Inter,sans-serif;over
 .pg{display:none}.pg.on{display:block}
 .preview{background:#E3B23C;color:#1F1A19;font:600 14px/1.4 Inter,sans-serif;text-align:center;padding:8px 16px}
 img{max-width:100%}
-.pg > div > header, .pg header:first-of-type{position:sticky;top:0;z-index:50;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.pg header:has(nav){position:sticky;top:0;z-index:50;box-shadow:0 2px 10px rgba(0,0,0,.18)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 #pg-home a{color:#962B22}
 #pg-home a:hover{color:#643D2C}
@@ -241,7 +241,7 @@ img{max-width:100%}
     <div class="wrap" style="display: flex; flex-direction: column; gap: 20px">
       <div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
         <p class="eyebrow" style="color: #962B22">Whakatuwheratanga · 1985</p>
-        <h2>Titihuia Kereama at the opening of Te Kura Kaupapa Māori o Hoani Waititi Marae</h2>
+        <h2>Titihuia Kereama at the opening of Te Kura Kaupapa Māori o Hoani Waititi</h2>
       </div>
       <figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
         <img src="assets/tkkm-hoani-waititi-1985.jpg" alt="Pita Sharples stands speaking, holding a tokotoko. David Lange is seated to his right, Titihuia Kereama to his left, and Paul Reeves beside her." style="width: 100%; height: auto; border-radius: 16px; display: block">
@@ -312,7 +312,7 @@ img{max-width:100%}
     <div class="wrap" style="display: flex; flex-direction: column; gap: 16px">
       <p class="eyebrow" style="color: #E3B23C">Kaitiaki · The work of our trust</p>
       <h1 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: clamp(36px, 6vw, 60px); line-height: 1.05">Te Manawa Hou Trust</h1>
-      <p style="margin: 0; font-size: 19px; line-height: 1.55; max-width: 680px; color: #D8CFBE">One dollar beside each child's name, written in Heringa's diary under the words <em>Te Manawa Hou</em>. A small beginning, saved for the day someone would need it. That is who we are.</p>
+      <p style="margin: 0; font-size: 19px; line-height: 1.55; max-width: 680px; color: #D8CFBE">In Heringa's diary, under the words <em>Te Manawa Hou</em>, each of his children's names has a dollar beside it. He was putting a little away for the day one of them might need it. We took his words as our name, and his care as our purpose.</p>
     </div>
   </section>
 
@@ -322,9 +322,19 @@ img{max-width:100%}
       <div style="display: flex; flex-direction: column; gap: 12px; max-width: 680px">
         <p class="eyebrow" style="color: #962B22">Ngā Kaitiaki · Our trustees</p>
         <h2>Our trustees, one kaupapa</h2>
-        <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3A302D">Our trustees look after the trust on behalf of all of us. Begun by the whānau in 2019, our Trust Order (2023), through the Charitable Trusts process and the Māori Land Court, gives them the authority to act.</p>
+        <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3A302D">Seven of us carry this trust on behalf of all of us. The whānau started it in 2019, and our Trust Order, granted in 2023 under the Charitable Trusts Act and through the Māori Land Court, gives us the right to act.</p>
       </div>
       <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px">
+        
+          <div style="display: flex; gap: 16px; align-items: center; padding: 20px; border-radius: 16px; background: #F7F4EE">
+            <div style="flex: none; width: 64px; height: 64px; border-radius: 999px; background: url(assets/trustee-paora.jpg) center 25%/cover #1F1A19; color: #F7F4EE; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', serif; font-size: 24px"></div>
+            <div><p style="margin: 0; font-weight: 600; font-size: 17px">Paora Graham</p><p style="margin: 2px 0 0; font-size: 15px; color: #5E524C">Kaumātua</p></div>
+          </div>
+        
+          <div style="display: flex; gap: 16px; align-items: center; padding: 20px; border-radius: 16px; background: #F7F4EE">
+            <div style="flex: none; width: 64px; height: 64px; border-radius: 999px; background: url(assets/trustee-miha.jpg) center 30%/cover #1F1A19; color: #F7F4EE; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', serif; font-size: 24px"></div>
+            <div><p style="margin: 0; font-weight: 600; font-size: 17px">Miha Graham</p><p style="margin: 2px 0 0; font-size: 15px; color: #5E524C">Kaumātua</p></div>
+          </div>
         
           <div style="display: flex; gap: 16px; align-items: center; padding: 20px; border-radius: 16px; background: #F7F4EE">
             <div style="flex: none; width: 64px; height: 64px; border-radius: 999px; background: #1F1A19; color: #F7F4EE; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', serif; font-size: 24px">CG</div>
@@ -334,16 +344,6 @@ img{max-width:100%}
           <div style="display: flex; gap: 16px; align-items: center; padding: 20px; border-radius: 16px; background: #F7F4EE">
             <div style="flex: none; width: 64px; height: 64px; border-radius: 999px; background: #1F1A19; color: #F7F4EE; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', serif; font-size: 24px">MS</div>
             <div><p style="margin: 0; font-weight: 600; font-size: 17px">Melanie Sweet</p><p style="margin: 2px 0 0; font-size: 15px; color: #5E524C">Whakapapa Kaitiaki and Secretary</p></div>
-          </div>
-        
-          <div style="display: flex; gap: 16px; align-items: center; padding: 20px; border-radius: 16px; background: #F7F4EE">
-            <div style="flex: none; width: 64px; height: 64px; border-radius: 999px; background: #1F1A19; color: #F7F4EE; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', serif; font-size: 24px">PG</div>
-            <div><p style="margin: 0; font-weight: 600; font-size: 17px">Paul Graham</p><p style="margin: 2px 0 0; font-size: 15px; color: #5E524C">Kaumātua</p></div>
-          </div>
-        
-          <div style="display: flex; gap: 16px; align-items: center; padding: 20px; border-radius: 16px; background: #F7F4EE">
-            <div style="flex: none; width: 64px; height: 64px; border-radius: 999px; background: #1F1A19; color: #F7F4EE; display: flex; align-items: center; justify-content: center; font-family: 'DM Serif Display', serif; font-size: 24px">MG</div>
-            <div><p style="margin: 0; font-weight: 600; font-size: 17px">Miha Graham</p><p style="margin: 2px 0 0; font-size: 15px; color: #5E524C">Kaumātua</p></div>
           </div>
         
           <div style="display: flex; gap: 16px; align-items: center; padding: 20px; border-radius: 16px; background: #F7F4EE">
@@ -396,7 +396,7 @@ img{max-width:100%}
             <p class="mean" style="margin: 0; font-size: 16px; line-height: 1.45; font-weight: 600; text-align: center">We are honest and true to each other.</p>
             <div style="border-top: 1px solid #E3DBCE; padding-top: 12px; display: flex; flex-direction: column; gap: 8px">
               <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #5E524C">How we live it</p>
-              <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.45; color: #3A302D"><li style="display: flex; gap: 8px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 7px; width: 7px; height: 7px; border-radius: 2px; background: #643D2C; transform: rotate(45deg)"></span><span>We say what we mean and keep our word</span></li><li style="display: flex; gap: 8px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 7px; width: 7px; height: 7px; border-radius: 2px; background: #643D2C; transform: rotate(45deg)"></span><span>We share information with beneficiaries</span></li><li style="display: flex; gap: 8px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 7px; width: 7px; height: 7px; border-radius: 2px; background: #643D2C; transform: rotate(45deg)"></span><span>We declare any conflict of interest</span></li></ul>
+              <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.45; color: #3A302D"><li style="display: flex; gap: 8px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 7px; width: 7px; height: 7px; border-radius: 2px; background: #643D2C; transform: rotate(45deg)"></span><span>We say what we mean and keep our word</span></li><li style="display: flex; gap: 8px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 7px; width: 7px; height: 7px; border-radius: 2px; background: #643D2C; transform: rotate(45deg)"></span><span>We share information with uri (descendants)</span></li><li style="display: flex; gap: 8px; align-items: flex-start"><span aria-hidden="true" style="flex: none; margin-top: 7px; width: 7px; height: 7px; border-radius: 2px; background: #643D2C; transform: rotate(45deg)"></span><span>We declare any conflict of interest</span></li></ul>
             </div>
           </div>
         </article>
@@ -539,12 +539,12 @@ img{max-width:100%}
   </section>
   <section style="padding: 48px 0 72px">
     <div class="wrap" style="display: flex; flex-direction: column; gap: 24px">
-      <div style="display: flex; flex-direction: column; gap: 16px; padding-bottom: 16px; border-bottom: 1px solid #E3DBCE"><p class="eyebrow" style="margin: 0; color: #962B22">Ngā hua o Whiringa-ā-rangi · November highlights</p><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 24px; align-items: start"><figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img src="assets/greer-21st.jpg" alt="Whānau gathered at night for Greer's 21st" style="width: 100%; height: auto; display: block; border-radius: 14px"><figcaption style="font-size: 15px; line-height: 1.5; color: #3A302D"><strong>Greer's 21st.</strong> Whānau gathered to celebrate Greer, the new kaitiaki of Te Hononga, which she received on 28 November 2026.</figcaption></figure><figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img src="assets/ashton-far-north.jpg" alt="Whānau standing together at a beach in the Far North" style="width: 100%; height: auto; display: block; border-radius: 14px"><figcaption style="font-size: 15px; line-height: 1.5; color: #3A302D"><strong>Ashton in the Far North.</strong> Ashton, who held Te Hononga before Greer, connecting with his cousins in the Far North.</figcaption></figure></div></div>
+      <div style="display: flex; flex-direction: column; gap: 16px; padding-bottom: 16px; border-bottom: 1px solid #E3DBCE"><p class="eyebrow" style="margin: 0; color: #962B22">Ngā hua o Whiringa-ā-rangi · November highlights</p><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 24px; align-items: start"><figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img src="assets/greer-21st.jpg" alt="Whānau gathered at night for Greer's 21st" style="width: 100%; height: auto; display: block; border-radius: 14px"><figcaption style="font-size: 15px; line-height: 1.5; color: #3A302D"><strong>Greer's 21st.</strong> Whānau gathered to celebrate Greer, the new kaitiaki of Te Hononga, which she received on 28 November 2026.<span style="display: block; margin-top: 6px; font-size: 13px; color: #5E524C">From left: Michelle, Jade, Wade, Anton, Greer, Luke, Ashton, Nikki and Chris.</span></figcaption></figure><figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img src="assets/ashton-far-north-43.jpg" alt="Whānau standing together at a beach in the Far North" style="width: 100%; height: auto; display: block; border-radius: 14px"><figcaption style="font-size: 15px; line-height: 1.5; color: #3A302D"><strong>Ashton in the Far North.</strong> Ashton, who held Te Hononga before Greer, connecting with his cousins in the Far North.<span style="display: block; margin-top: 6px; font-size: 13px; color: #5E524C">From left: Kaitiaki, Aunty George, Ashton, Braxton, Michelle, Luke, Tangaroa and Aaron.</span></figcaption></figure></div></div>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 16px; align-items: stretch">
         <div class="card" style="gap: 16px; border-top: 6px solid #962B22"><div><p style="margin: 0; font-family: 'DM Serif Display', serif; font-size: 22px; line-height: 1.2; font-size: 28px; color: #962B22">Hakihea</p><p class="eyebrow" style="color: #5E524C">December</p></div><div style="display: flex; flex-direction: column; gap: 6px"><span class="tag" style="background: #E3B23C">Pawarenga</span><p style="margin: 0; font-family: 'DM Serif Display', serif; font-size: 22px; line-height: 1.2">Pawarenga Sports Day</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3A302D">The Heringa and Titihuia Kereama Memorial races, sponsored by our whānau.</p><p style="margin: 0; font-size: 13px; font-weight: 600; color: #5E524C">31 December 2026</p></div><hr style="margin: 0; border: 0; border-top: 1px solid #E3DBCE"><div style="display: flex; flex-direction: column; gap: 6px"><span class="tag">Te Manawa Hou</span><p style="margin: 0; font-family: 'DM Serif Display', serif; font-size: 22px; line-height: 1.2">Our new website and register</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3A302D">Register with Ko Wai Ahau? to see our whakapapa and add your pēpi.</p><p style="margin: 0; font-size: 13px; font-weight: 600; color: #5E524C">December 2026</p></div></div>
         <div class="card" style="gap: 16px; border-top: 6px solid #962B22"><div><p style="margin: 0; font-family: 'DM Serif Display', serif; font-size: 22px; line-height: 1.2; font-size: 28px; color: #962B22">Kohitātea</p><p class="eyebrow" style="color: #5E524C">January</p></div><div style="display: flex; flex-direction: column; gap: 6px"><span class="tag" style="background: #E3B23C">Ngā mihi</span><p style="margin: 0; font-family: 'DM Serif Display', serif; font-size: 22px; line-height: 1.2">Robert and Bea are getting married</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3A302D">Ngā mihi aroha ki a kōrua! Robert and Bea marry in Tauranga. Whānau can find the details in the members area.</p><p style="margin: 0; font-size: 13px; font-weight: 600; color: #5E524C">23 January 2027</p></div></div>
         <div class="card" style="gap: 16px; border-top: 6px solid #962B22"><div><p style="margin: 0; font-family: 'DM Serif Display', serif; font-size: 22px; line-height: 1.2; font-size: 28px; color: #962B22">Huitanguru</p><p class="eyebrow" style="color: #5E524C">February</p></div><div style="display: flex; flex-direction: column; gap: 6px"><span class="tag">Te Hononga</span><p style="margin: 0; font-family: 'DM Serif Display', serif; font-size: 22px; line-height: 1.2">Te Hononga passes on</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3A302D">Te Hononga goes to its next kaitiaki, Emily Christiana Jelavich.</p><p style="margin: 0; font-size: 13px; font-weight: 600; color: #5E524C">February 2027</p></div></div>
-        <div class="card" style="gap: 16px; border-top: 6px solid #962B22"><div><p style="margin: 0; font-family: 'DM Serif Display', serif; font-size: 22px; line-height: 1.2; font-size: 28px; color: #962B22">Poutūterangi</p><p class="eyebrow" style="color: #5E524C">March</p></div><div style="display: flex; flex-direction: column; gap: 6px"><span class="tag">Trust hui</span><p style="margin: 0; font-family: 'DM Serif Display', serif; font-size: 22px; line-height: 1.2">Annual general meeting</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3A302D">All beneficiaries are welcome: reports, accounts, trustee elections, and a chance to help shape our four pou and the next ten years.</p><p style="margin: 0; font-size: 13px; font-weight: 600; color: #5E524C">March 2027 · to be confirmed</p></div></div>
+        <div class="card" style="gap: 16px; border-top: 6px solid #962B22"><div><p style="margin: 0; font-family: 'DM Serif Display', serif; font-size: 22px; line-height: 1.2; font-size: 28px; color: #962B22">Poutūterangi</p><p class="eyebrow" style="color: #5E524C">March</p></div><div style="display: flex; flex-direction: column; gap: 6px"><span class="tag">Trust hui</span><p style="margin: 0; font-family: 'DM Serif Display', serif; font-size: 22px; line-height: 1.2">Annual general meeting</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #3A302D">All uri (descendants) are welcome: reports, accounts, trustee elections, and a chance to help shape our four pou and the next ten years.</p><p style="margin: 0; font-size: 13px; font-weight: 600; color: #5E524C">March 2027 · to be confirmed</p></div></div>
       </div>
       <div style="padding: 20px 24px; border-radius: 14px; background: #D8CFBE; font-size: 16px">Have news to share? Post it in the whānau Messenger or Facebook group, or email <a href="mailto:temanawahou@gmail.com">temanawahou@gmail.com</a>.</div>
     </div>
@@ -566,7 +566,7 @@ img{max-width:100%}
       <a href="#trust" style="color: #D8CFBE; font-size: 15px; text-decoration: none; padding: 12px 0; align-self: flex-start">← Back to Kaitiaki</a>
       <p class="eyebrow" style="color: #D8CFBE">Te Mahere Rautaki · Strategic plan <span class="ph">[Draft]</span></p>
       <h1 style="margin: 0; font-family: 'DM Serif Display', serif; font-weight: 400; font-size: clamp(40px, 6vw, 68px); line-height: 1.05">Our plan for the next 10 years</h1>
-      <p style="margin: 0; font-size: 19px; line-height: 1.5; max-width: 700px; color: #D8CFBE">124 of us descend from Heringa Kereama and Titihuia. These pou are a starting point for kōrero with all of us. Nothing here is final until the whānau agree it at <span class="ph">[hui / AGM, date]</span>.</p>
+      <p style="margin: 0; font-size: 19px; line-height: 1.5; max-width: 700px; color: #D8CFBE">124 of us descend from Heringa and Titihuia Kereama. These pou are a starting point for kōrero with all of us. Nothing here is final until the whānau agree it at <span class="ph">[hui / AGM, date]</span>.</p>
     </div>
   </header>
 
@@ -609,7 +609,7 @@ img{max-width:100%}
             </div>
             <div class="tstrip" aria-hidden="true"></div>
             <div style="padding: 14px; display: flex; flex-direction: column; gap: 8px; flex: 1">
-              <div style="padding: 16px; border-radius: 12px; background: #F7F4EE;"><p style="margin: 0 0 8px; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #5E524C">1 year · First steps</p><ul class="goals"><li>Record the kōrero of our kaumātua on audio and video while we can</li><li>Agree a privacy and tikanga policy for our records</li><li>Register the first [50] of our 123 descendants</li></ul></div>
+              <div style="padding: 16px; border-radius: 12px; background: #F7F4EE;"><p style="margin: 0 0 8px; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #5E524C">1 year · First steps</p><ul class="goals"><li>Record the kōrero of our kaumātua on audio and video while we can</li><li>Agree a privacy and tikanga policy for our records</li><li>Register the first [50] of our 124 uri (descendants)</li></ul></div>
               <p aria-hidden="true" style="margin: -2px 0; text-align: center; font-size: 18px; line-height: 1; color: #643D2C">↓</p>
               <div style="padding: 16px; border-radius: 12px; background: #F7F4EE;"><p style="margin: 0 0 8px; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #5E524C">3 years</p><ul class="goals"><li>Every line recorded down to the newest pēpi</li><li>Add Titihuia’s side of the whakapapa</li><li>Records backed up safely, with a copy offline</li></ul></div>
               <p aria-hidden="true" style="margin: -2px 0; text-align: center; font-size: 18px; line-height: 1; color: #643D2C">↓</p>
@@ -625,9 +625,9 @@ img{max-width:100%}
             </div>
             <div class="tstrip" aria-hidden="true"></div>
             <div style="padding: 14px; display: flex; flex-direction: column; gap: 8px; flex: 1">
-              <div style="padding: 16px; border-radius: 12px; background: #F7F4EE;"><p style="margin: 0 0 8px; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #5E524C">1 year · First steps</p><ul class="goals"><li>Write and record the pepeha for each line in the members area</li><li>One whānau hīkoi to Ōhākī Marae, Pawarenga</li><li>A pepeha wānanga for all ages</li></ul></div>
+              <div style="padding: 16px; border-radius: 12px; background: #F7F4EE;"><p style="margin: 0 0 8px; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #5E524C">1 year · First steps</p><ul class="goals"><li>Write and record the pepeha for each line in the members area</li><li>One whānau hīkoi to Ōhākī Marae, Pawarenga</li><li>A pepeha wānanga for all ages: what a pepeha is, and why it matters for who we are</li></ul></div>
               <p aria-hidden="true" style="margin: -2px 0; text-align: center; font-size: 18px; line-height: 1; color: #962B22">↓</p>
-              <div style="padding: 16px; border-radius: 12px; background: #F7F4EE;"><p style="margin: 0 0 8px; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #5E524C">3 years</p><ul class="goals"><li>Hīkoi to all three marae: Ōhākī, Parawhenua and Hoani Waititi</li><li>Every household can stand and say its pepeha</li><li>Stronger ties with the haukāinga at each marae</li></ul></div>
+              <div style="padding: 16px; border-radius: 12px; background: #F7F4EE;"><p style="margin: 0 0 8px; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #5E524C">3 years</p><ul class="goals"><li>Hīkoi to all three marae: Ōhākī, Parawhenua and Hoani Waititi</li><li>Every household can stand and say their pepeha</li><li>Stronger ties with the haukāinga at each marae</li></ul></div>
               <p aria-hidden="true" style="margin: -2px 0; text-align: center; font-size: 18px; line-height: 1; color: #962B22">↓</p>
               <div style="padding: 16px; border-radius: 12px; background: #EFE7DA; flex: 1; border-bottom: 6px solid #962B22;"><p style="margin: 0 0 8px; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #5E524C">10 years · Success looks like</p><ul class="goals"><li>Our first reo speakers since Heringa and Titihuia Kereama</li><li>Whānau stand on our paepae, in the kitchen and at the karanga</li><li>Mokopuna learn their pepeha at home, not from outside</li></ul></div>
             </div>
@@ -650,7 +650,7 @@ img{max-width:100%}
           </article>
         
       </div>
-      <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A302D; max-width: 760px">Like a growing rākau, each pou builds on what comes first: the small steps of the first year lead to the generation ahead.</p>
+      <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A302D">Like a growing rākau, each pou builds on what comes first: the small steps of the first year lead to the generation ahead.</p>
     </div>
   </section>
 
@@ -658,7 +658,7 @@ img{max-width:100%}
     <div class="wrap" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
       <div style="display: flex; flex-direction: column; gap: 10px; max-width: 600px">
         <h2>Have your say</h2>
-        <p style="margin: 0; font-size: 18px; line-height: 1.5; color: #D8CFBE">Registered whānau can comment on the draft pou in the members area before <span class="ph">[date]</span>.</p>
+        <p style="margin: 0; font-size: 18px; line-height: 1.5; color: #D8CFBE">Uri (descendants) can have their say on the draft pou in the members area before <span class="ph">[date]</span>.</p>
       </div>
       <a href="#members" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border-radius: 999px; background: #962B22; color: #F7F4EE; font-weight: 600; font-size: 17px; text-decoration: none">Members login</a>
     </div>
